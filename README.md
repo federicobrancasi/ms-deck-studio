@@ -34,6 +34,7 @@ pictures ([docs/illustrating.md](docs/illustrating.md) explains how).
 | | |
 | --- | --- |
 | [![demo-talk](dist/examples/demo-talk-contact.png)](dist/examples/demo-talk.pdf) | **A team of agents**<br>A hackathon demo talk: where the idea came from, how it works click by click, a live demo, real moments as chats.<br>[PDF](dist/examples/demo-talk.pdf) · [source](examples/demo-talk.mjs) |
+| [![copilot-fusion](dist/examples/copilot-fusion-contact.png)](dist/examples/copilot-fusion.pdf) | **A team of models** · real work<br>A five-minute livestream talk: one task is hundreds of model calls, a router picks a team per turn, and the public #1 results.<br>[PDF](dist/examples/copilot-fusion.pdf) · [source](examples/copilot-fusion.mjs) |
 | [![new-terminal](dist/examples/new-terminal-contact.png)](dist/examples/new-terminal.pdf) | **A port**<br>Four cargo lines move to a new terminal before the old quay closes: a ship of countable boxes, a lighthouse over hazards, a storm.<br>[PDF](dist/examples/new-terminal.pdf) · [source](examples/new-terminal.mjs) |
 | [![pet-studio-example](dist/examples/pet-studio-example-contact.png)](dist/examples/pet-studio-example.pdf) | **A pixel film set** · real work<br>Films, reels, images and new moves of the VS Code pet, made by asking an agent in chat. Real sprites.<br>[PDF](dist/examples/pet-studio-example.pdf) · [source](examples/pet-studio-example.mjs) |
 | [![tasting-pass](dist/examples/tasting-pass-contact.png)](dist/examples/tasting-pass.pdf) | **A kitchen**<br>A restaurant adds a tasting pass: a cook, a taster and a remake, all drawn from one chef in every pose.<br>[PDF](dist/examples/tasting-pass.pdf) · [source](examples/tasting-pass.mjs) |
@@ -145,6 +146,7 @@ A slide looks like this:
 | --- | --- | --- |
 | [examples/chat-media.mjs](examples/chat-media.mjs) | **Real work, a chat with a voice and a pen.** Three VS Code PRs: read aloud, image generation, the pet learns moves | `npm run build -- --deck chat-media` |
 | [examples/agents-speed.mjs](examples/agents-speed.mjs) | **Real work, a workbench.** Twelve small VS Code PRs: side-by-side sessions, attachments, polish, speed | `npm run build -- --deck agents-speed` |
+| [examples/copilot-fusion.mjs](examples/copilot-fusion.mjs) | **Real work, a team of models.** The Copilot Fusion livestream talk: calls as dots, robots for models, receipts and squares drawn to scale | `npm run build -- --deck copilot-fusion` |
 | [examples/freight-line.mjs](examples/freight-line.mjs) | **Illustrated, a railway.** A dispatch office in three steps, each a new question | `npm run build -- --deck freight-line` |
 | [examples/switchboard.mjs](examples/switchboard.mjs) | **Illustrated, a switchboard.** A hotel asks a few questions before patching each call | `npm run build -- --deck switchboard` |
 | [examples/fitting-room.mjs](examples/fitting-room.mjs) | **Illustrated, a tailor's rack.** The cheapest model that fits each request | `npm run build -- --deck fitting-room` |

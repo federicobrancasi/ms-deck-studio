@@ -1,5 +1,6 @@
 [
 	{ "deck": "demo-talk", "world": "A team of agents", "blurb": "A hackathon demo talk: where the idea came from, how it works click by click, a live demo, real moments as chats." },
+	{ "deck": "copilot-fusion", "world": "A team of models", "real": true, "blurb": "A five-minute livestream talk: one task is hundreds of model calls, a router picks a team per turn, and the public #1 results." },
 	{ "deck": "new-terminal", "world": "A port", "blurb": "Four cargo lines move to a new terminal before the old quay closes: a ship of countable boxes, a lighthouse over hazards, a storm." },
 	{ "deck": "pet-studio-example", "world": "A pixel film set", "real": true, "blurb": "Films, reels, images and new moves of the VS Code pet, made by asking an agent in chat. Real sprites." },
 	{ "deck": "tasting-pass", "world": "A kitchen", "blurb": "A restaurant adds a tasting pass: a cook, a taster and a remake, all drawn from one chef in every pose." },
